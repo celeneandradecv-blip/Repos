@@ -1,1 +1,1 @@
-"Este ‚ o meu primeiro ficheiro com Git" 
+"Este é o meu segundo teste com Git. Estou a aprender a fazer commits." 
